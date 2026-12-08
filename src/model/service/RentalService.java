@@ -29,7 +29,7 @@ public class RentalService {
         else {
             basicPayment = PricePerDay * Math.ceil(hour / 24.0);
         }
-        double Tax = taxService.Tax(basicPayment);
+        double Tax = taxService.tax(basicPayment);
         carRental.setInvoice(new Invoice(basicPayment, Tax));
     }
 }
