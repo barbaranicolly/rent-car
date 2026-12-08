@@ -9,7 +9,8 @@ Sistema de aluguer de carros desenvolvido em Java.
 - Geração da fatura com valor base, imposto e total
 
 ## Tecnologias
-- Java
+
+- Java 8+
 - IntelliJ IDEA
 
 ## Estrutura
